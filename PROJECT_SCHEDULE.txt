@@ -1,0 +1,131 @@
+
+                        CareFlow — Integrated Hospital Management System
+                              PROJECT WORK SCHEDULE & LOG
+                        ============================================
+
+Course       : Web Development Lab (MCA — Semester 2)
+Project Title: CareFlow — Integrated Hospital Management System
+Team Members :
+  1. Samaa (Lead Developer / Backend-Logic & Integration)
+  2. [Partner Name] (UI/UX Design & Frontend Components)
+
+Duration     : 1 Week (4 March 2026 — 10 March 2026)
+Tech Stack   : React.js, Tailwind CSS, Vite, JavaScript (ES6+)
+
+────────────────────────────────────────────────────────────────────────
+                          DAY-WISE WORK BREAKDOWN
+────────────────────────────────────────────────────────────────────────
+
+DATE            │ DAY       │ WORK DONE                                         │ WHO DID WHAT                                           │ COMMUNICATION
+────────────────┼───────────┼───────────────────────────────────────────────────┼────────────────────────────────────────────────────────┼──────────────────────────
+4 March 2026    │ Wednesday │ Project Planning & Requirement Analysis            │ Both: Discussed requirements, finalized the 3 views   │ Met in-person after
+                │           │ — Identified 3 role-based views: Receptionist,     │ (Receptionist, Patient Portal, Physician).             │ class (4:00 PM –
+                │           │   Patient Portal, Physician Workspace             │ Samaa: Created project repo & initial folder structure  │ 5:30 PM)
+                │           │ — Chose React + Tailwind CSS + Vite               │ [Partner]: Researched UI references for hospital apps  │
+                │           │ — Drafted wireframes for all 3 views              │                                                        │
+────────────────┼───────────┼───────────────────────────────────────────────────┼────────────────────────────────────────────────────────┼──────────────────────────
+5 March 2026    │ Thursday  │ Project Setup & Dummy Data Creation                │ Samaa: Set up Vite + React project, installed          │ WhatsApp call
+                │           │ — Initialized project with Vite (React template)  │ Tailwind CSS, configured postcss & tailwind.config.    │ (7:00 PM – 7:45 PM)
+                │           │ — Configured Tailwind CSS with custom color theme │ Created data.js with all dummy patient/doctor data.     │
+                │           │ — Created realistic dummy data (8 patients,       │ [Partner]: Designed the color palette (blues, whites,   │
+                │           │   6 doctors, departments, appointments, queue)    │ status colors), finalized font choice (Inter).         │
+────────────────┼───────────┼───────────────────────────────────────────────────┼────────────────────────────────────────────────────────┼──────────────────────────
+6 March 2026    │ Friday    │ Navigation Bar & App Shell                         │ Samaa: Built App.jsx with shared state management     │ WhatsApp messages
+                │           │ — Built responsive top navigation with role        │ (useState for patients, queue, appointments).          │ exchanged throughout
+                │           │   switching (Receptionist / Patient / Physician)  │ Implemented mobile hamburger menu.                     │ the day. Shared
+                │           │ — Implemented mobile-responsive hamburger menu    │ [Partner]: Styled the navigation bar, logo section,    │ screenshots at
+                │           │ — Set up shared state (patients, queue,           │ designed active/hover states for nav buttons.           │ 9:00 PM to review.
+                │           │   appointments) lifted to App component           │                                                        │
+────────────────┼───────────┼───────────────────────────────────────────────────┼────────────────────────────────────────────────────────┼──────────────────────────
+7 March 2026    │ Saturday  │ Receptionist Dashboard (Desktop-Optimized)         │ Samaa: Built patient registration form with             │ Video call
+                │           │ — Live Queue display with token numbers           │ validation, auto-add-to-queue logic, search/filter.    │ (11:00 AM – 12:30 PM)
+                │           │ — Differentiated Walk-in vs Scheduled patients    │ [Partner]: Designed the Live Queue table layout,        │ Worked together
+                │           │ — Quick Patient Lookup (search by name/ID/phone)  │ stat cards (In Queue, Walk-ins, Scheduled, Completed), │ on the full
+                │           │ — New Patient Registration form (auto adds to Q)  │ mobile card view for queue items.                      │ dashboard layout.
+                │           │ — Status badges and stat cards                    │                                                        │
+────────────────┼───────────┼───────────────────────────────────────────────────┼────────────────────────────────────────────────────────┼──────────────────────────
+8 March 2026    │ Sunday    │ Patient Portal (Mobile-Friendly)                   │ Samaa: Built the calendar component with month          │ WhatsApp call
+                │           │ — Interactive calendar grid for date selection     │ navigation, date selection, past-date/Sunday            │ (5:00 PM – 6:00 PM)
+                │           │ — Available vs Unavailable time-slot picker       │ disabling. Implemented booking logic & appointment     │
+                │           │ — Doctor selection grid                           │ state updates.                                         │
+                │           │ — Upcoming Appointments tab                       │ [Partner]: Designed the tabbed interface (Upcoming /    │
+                │           │ — Visit History tab with prescription details     │ History / Book), styled appointment cards, time-slot   │
+                │           │ — Appointment booking with confirmation           │ buttons (available/full/selected states), visit history │
+                │           │                                                   │ cards with prescription & notes display.                │
+────────────────┼───────────┼───────────────────────────────────────────────────┼────────────────────────────────────────────────────────┼──────────────────────────
+9 March 2026    │ Monday    │ Physician Workspace (Tablet/Desktop)               │ Samaa: Implemented "Complete Consultation" logic—      │ Met in-person after
+                │           │ — Doctor's daily queue (Active/Waiting/Done)      │ marks patient as done, auto-promotes next waiting      │ class (3:30 PM –
+                │           │ — Daily schedule from appointments                │ patient to active. Built clinical notes + patient      │ 5:00 PM) for final
+                │           │ — Patient medical history timeline view           │ history timeline.                                      │ integration.
+                │           │ — Current Consultation panel with clinical notes  │ [Partner]: Styled the consultation panel, patient       │
+                │           │ — "Complete Consultation" button — advances queue  │ info chips, timeline dots & layout, queue sidebar.     │
+                │           │ — Patient info chips (age, gender, blood, phone)  │                                                        │
+────────────────┼───────────┼───────────────────────────────────────────────────┼────────────────────────────────────────────────────────┼──────────────────────────
+10 March 2026   │ Tuesday   │ Final Polish & Icon Replacement                    │ Samaa: Replaced all emoji icons with proper SVG        │ WhatsApp call
+                │           │ — Replaced all emojis with clean SVG icons        │ icon components (Icons.jsx). Final build verification. │ (8:00 AM – 8:30 AM)
+                │           │ — Created reusable Icons.jsx component            │ [Partner]: Final UI review, checked responsive layout  │ Final check before
+                │           │ — Cross-browser & responsive testing              │ on mobile & desktop, tested all interactive flows.     │ submission.
+                │           │ — Prepared project for submission                 │ Both: Prepared this project schedule document.          │
+                │           │ — Final build verification (0 errors)             │                                                        │
+────────────────┴───────────┴───────────────────────────────────────────────────┴────────────────────────────────────────────────────────┴──────────────────────────
+
+────────────────────────────────────────────────────────────────────────
+                            FEATURES SUMMARY
+────────────────────────────────────────────────────────────────────────
+
+1. RECEPTIONIST DASHBOARD (Desktop-Optimized)
+   - Live Queue Management with token numbers
+   - Walk-in vs Scheduled patient differentiation
+   - Quick Patient Lookup (search by name, ID, phone)
+   - New Patient Registration form with auto-queue addition
+   - Real-time stat cards (In Queue, Walk-ins, Scheduled, Completed)
+
+2. PATIENT PORTAL (Mobile-Friendly)
+   - Touch-friendly calendar grid with month navigation
+   - Available vs Full time-slot display
+   - Doctor selection with department info
+   - Upcoming Appointments dashboard
+   - Visit History with diagnosis, prescriptions & clinical notes
+   - One-tap appointment booking with confirmation
+
+3. PHYSICIAN WORKSPACE (Tablet/Desktop)
+   - Doctor-specific daily queue (Active → Waiting → Done)
+   - Today's appointment schedule
+   - Current Consultation panel with clinical notes text area
+   - "Complete Consultation" button — advances queue automatically
+   - Chronological patient medical history timeline
+   - Patient info at a glance (age, gender, blood group, phone)
+
+────────────────────────────────────────────────────────────────────────
+                            TECH DETAILS
+────────────────────────────────────────────────────────────────────────
+
+Framework    : React 18 (with Hooks — useState, useMemo)
+Styling      : Tailwind CSS 3.4 (utility-first, fully responsive)
+Build Tool   : Vite 6
+Icons        : Custom SVG components (no external icon library)
+Data         : Local state with realistic dummy data (no backend)
+Font         : Inter (Google Fonts)
+Responsive   : Desktop, Tablet, and Mobile layouts
+
+────────────────────────────────────────────────────────────────────────
+
+Total Files Created : 9 source files
+  - src/App.jsx                          (Main app + navigation + shared state)
+  - src/main.jsx                         (Entry point)
+  - src/index.css                        (Tailwind directives + custom styles)
+  - src/data.js                          (All dummy data)
+  - src/components/ReceptionistDashboard.jsx
+  - src/components/PatientPortal.jsx
+  - src/components/PhysicianWorkspace.jsx
+  - src/components/Icons.jsx             (Reusable SVG icon components)
+  - Configuration: vite.config.js, tailwind.config.js, postcss.config.js
+
+────────────────────────────────────────────────────────────────────────
+                         SIGNATURES
+────────────────────────────────────────────────────────────────────────
+
+1. Samaa              ___________________________    Date: 10/03/2026
+
+2. [Partner Name]     ___________________________    Date: 10/03/2026
+
